@@ -1,0 +1,14 @@
+[profile.default]
+src = "assignments"
+test = "assignments"
+script = "script"
+out = "out"
+cache_path = "cache"
+solc_version = "0.8.26"
+optimizer = true
+optimizer_runs = 200
+# No external Solidity dependencies: the repo builds from a clean clone
+# with only Foundry installed, so nothing can break from a missing submodule.
+
+[fmt]
+line_length = 120
