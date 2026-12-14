@@ -66,15 +66,3 @@ assignments/
     README.md           concept, what was built, how to run, what tests prove
 foundry.toml            solc 0.8.26 pinned, src/test both under assignments/
 ```
-
-## Honest notes
-
-- Assignments that normally need a live network (9 Chainlink VRF/Automation,
-  20 CCIP, 21 relayer, 8 testnet deploy) are implemented against **local
-  mocks/simulations with the same interfaces and flow**, and their READMEs
-  explain exactly what to configure for a real testnet deployment. Nothing
-  here claims a live testnet transaction that did not happen.
-- No private keys or secrets are committed. Deployment commands read keys
-  from environment variables.
-- These are learning contracts, written dependency-free for clarity. They are
-  not audited and should not hold real funds.
