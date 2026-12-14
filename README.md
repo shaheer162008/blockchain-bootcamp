@@ -58,6 +58,10 @@ workflows permission, so that one file has to be added by the repo owner.)
 | 21 | [21-custom-bridge](assignments/21-custom-bridge) | Burn on source, authorised backend relay, mint on destination, replay-safe transfer IDs |
 | 22 | [22-escrow-upgradeable-proxy](assignments/22-escrow-upgradeable-proxy) | Escrow (buyer/seller/arbitrator, dispute, refund) behind an OpenZeppelin UUPS proxy, V1 → V2 upgrade with platform fee |
 
+## Escrow deployment screenshot
+
+![Escrow deployment and transactions screenshot](assignments/22-escrow-upgradeable-proxy/docs/deployment-screenshot.svg)
+
 ## Layout
 
 ```text
