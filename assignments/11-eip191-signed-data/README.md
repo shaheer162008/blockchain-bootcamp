@@ -45,3 +45,9 @@ never store real private keys in code or in this repo — none are.
 ## Test screenshot
 
 ![Assignment 11 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/11-eip191-signed-data/Assignment11Remix.sol`](../../remix/11-eip191-signed-data/Assignment11Remix.sol): deploy `Assignment11Demo`, call `run()`, then read `result()`.
+
+![Assignment 11 Remix screenshot](docs/remix-screenshot.svg)

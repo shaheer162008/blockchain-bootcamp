@@ -50,3 +50,9 @@ repo; test keys exist only inside the tests.
 ## Test screenshot
 
 ![Assignment 13 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/13-eip3009-transfer-with-authorization/Assignment13Remix.sol`](../../remix/13-eip3009-transfer-with-authorization/Assignment13Remix.sol): deploy `Assignment13Demo`, call `run()`, then read `result()`.
+
+![Assignment 13 Remix screenshot](docs/remix-screenshot.svg)

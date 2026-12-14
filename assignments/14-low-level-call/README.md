@@ -61,3 +61,9 @@ forge test --match-path "assignments/14-*/test/*" -vv
 ## Test screenshot
 
 ![Assignment 14 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/14-low-level-call/Assignment14Remix.sol`](../../remix/14-low-level-call/Assignment14Remix.sol): deploy `Assignment14Demo`, call `run()`, then read `result()`.
+
+![Assignment 14 Remix screenshot](docs/remix-screenshot.svg)
