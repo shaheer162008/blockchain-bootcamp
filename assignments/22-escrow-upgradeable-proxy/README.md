@@ -1,7 +1,6 @@
 # Assignment 22 — Escrow Smart Contract Using Upgradeable Proxy
 
 **Student name:** Muhammad Shaheer
-**Student ID:** _TODO — add student ID here_
 
 ## What is an escrow, and what did sir ask for?
 
