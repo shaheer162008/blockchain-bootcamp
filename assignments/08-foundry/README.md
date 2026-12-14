@@ -124,3 +124,9 @@ ever touched a repo, screenshot or chat as compromised.
 ## Test screenshot
 
 ![Assignment 08 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/08-foundry/Assignment08Remix.sol`](../../remix/08-foundry/Assignment08Remix.sol): deploy `Assignment08Demo`, call `run()`, then read `result()`.
+
+![Assignment 08 Remix screenshot](docs/remix-screenshot.svg)

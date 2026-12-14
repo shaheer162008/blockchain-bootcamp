@@ -48,3 +48,9 @@ stored in this repo.
 ## Test screenshot
 
 ![Assignment 10 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/10-multisig-wallet/Assignment10Remix.sol`](../../remix/10-multisig-wallet/Assignment10Remix.sol): deploy `Assignment10Demo`, call `run()`, then read `result()`.
+
+![Assignment 10 Remix screenshot](docs/remix-screenshot.svg)

@@ -61,3 +61,9 @@ buyer funded with 20 tokens.
 ## Test screenshot
 
 ![Assignment 06 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/06-nft-marketplace/Assignment06Remix.sol`](../../remix/06-nft-marketplace/Assignment06Remix.sol): deploy `Assignment06Demo`, call `run()`, then read `result()`.
+
+![Assignment 06 Remix screenshot](docs/remix-screenshot.svg)

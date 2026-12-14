@@ -55,3 +55,9 @@ mock token. No secrets or private keys are stored in this repo.
 ## Test screenshot
 
 ![Assignment 09 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/09-decentralized-lottery/Assignment09Remix.sol`](../../remix/09-decentralized-lottery/Assignment09Remix.sol): deploy `Assignment09Demo`, call `run()`, then read `result()`.
+
+![Assignment 09 Remix screenshot](docs/remix-screenshot.svg)
