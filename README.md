@@ -58,9 +58,95 @@ workflows permission, so that one file has to be added by the repo owner.)
 | 21 | [21-custom-bridge](assignments/21-custom-bridge) | Burn on source, authorised backend relay, mint on destination, replay-safe transfer IDs |
 | 22 | [22-escrow-upgradeable-proxy](assignments/22-escrow-upgradeable-proxy) | Escrow (buyer/seller/arbitrator, dispute, refund) behind an OpenZeppelin UUPS proxy, V1 → V2 upgrade with platform fee |
 
-## Escrow deployment screenshot
+## Assignment screenshots
 
-![Escrow deployment and transactions screenshot](assignments/22-escrow-upgradeable-proxy/docs/deployment-screenshot.svg)
+### 01 — Blockchain Fundamentals
+
+![Assignment 01 screenshot](assignments/01-blockchain-fundamentals/docs/test-screenshot.svg)
+
+### 02 — Solidity Programming
+
+![Assignment 02 screenshot](assignments/02-solidity-programming/docs/test-screenshot.svg)
+
+### 03 — Fund Me
+
+![Assignment 03 screenshot](assignments/03-fund-me/docs/test-screenshot.svg)
+
+### 04 — Erc20 Token
+
+![Assignment 04 screenshot](assignments/04-erc20-token/docs/test-screenshot.svg)
+
+### 05 — Erc721 Nft
+
+![Assignment 05 screenshot](assignments/05-erc721-nft/docs/test-screenshot.svg)
+
+### 06 — Nft Marketplace
+
+![Assignment 06 screenshot](assignments/06-nft-marketplace/docs/test-screenshot.svg)
+
+### 07 — Factory Contract
+
+![Assignment 07 screenshot](assignments/07-factory-contract/docs/test-screenshot.svg)
+
+### 08 — Foundry
+
+![Assignment 08 screenshot](assignments/08-foundry/docs/test-screenshot.svg)
+
+### 09 — Decentralized Lottery
+
+![Assignment 09 screenshot](assignments/09-decentralized-lottery/docs/test-screenshot.svg)
+
+### 10 — Multisig Wallet
+
+![Assignment 10 screenshot](assignments/10-multisig-wallet/docs/test-screenshot.svg)
+
+### 11 — Eip191 Signed Data
+
+![Assignment 11 screenshot](assignments/11-eip191-signed-data/docs/test-screenshot.svg)
+
+### 12 — Eip712 Typed Data
+
+![Assignment 12 screenshot](assignments/12-eip712-typed-data/docs/test-screenshot.svg)
+
+### 13 — Eip3009 Transfer With Authorization
+
+![Assignment 13 screenshot](assignments/13-eip3009-transfer-with-authorization/docs/test-screenshot.svg)
+
+### 14 — Low Level Call
+
+![Assignment 14 screenshot](assignments/14-low-level-call/docs/test-screenshot.svg)
+
+### 15 — Delegatecall
+
+![Assignment 15 screenshot](assignments/15-delegatecall/docs/test-screenshot.svg)
+
+### 16 — Uups Proxy
+
+![Assignment 16 screenshot](assignments/16-uups-proxy/docs/test-screenshot.svg)
+
+### 17 — Weth
+
+![Assignment 17 screenshot](assignments/17-weth/docs/test-screenshot.svg)
+
+### 18 — Collateral Stablecoin
+
+![Assignment 18 screenshot](assignments/18-collateral-stablecoin/docs/test-screenshot.svg)
+
+### 19 — Stablecoin Fee Uups
+
+![Assignment 19 screenshot](assignments/19-stablecoin-fee-uups/docs/test-screenshot.svg)
+
+### 20 — Chainlink Ccip Bridge
+
+![Assignment 20 screenshot](assignments/20-chainlink-ccip-bridge/docs/test-screenshot.svg)
+
+### 21 — Custom Bridge
+
+![Assignment 21 screenshot](assignments/21-custom-bridge/docs/test-screenshot.svg)
+
+### 22 — Escrow Upgradeable Proxy
+
+![Assignment 22 screenshot](assignments/22-escrow-upgradeable-proxy/docs/deployment-screenshot.svg)
 
 ## Layout
 
