@@ -148,6 +148,8 @@ workflows permission, so that one file has to be added by the repo owner.)
 
 ![Assignment 22 screenshot](assignments/22-escrow-upgradeable-proxy/docs/deployment-screenshot.svg)
 
+![Assignment 22 Remix IDE screenshot](assignments/22-escrow-upgradeable-proxy/docs/remix-screenshot.svg)
+
 ## Layout
 
 ```text
