@@ -113,7 +113,7 @@ The same contract was also compiled and deployed in Remix IDE (Remix VM,
 Solidity 0.8.26): `EscrowDeployer` deployed the V1 implementation
 `0x5C9eb5D6a6C2c1B3EFc52255C0b356f116f6f66D` and UUPS proxy
 `0xb8f43EC36718ecCb339B75B727736ba14F174d77`, and `version()` through the
-proxy returned `1`. Use [`remix/EscrowRemixFlattened.sol`](remix/EscrowRemixFlattened.sol)
+proxy returned `1`. Use [`remix/22-escrow-upgradeable-proxy/EscrowRemixFlattened.sol`](../../remix/22-escrow-upgradeable-proxy/EscrowRemixFlattened.sol)
 (single file, no imports) to reproduce this in Remix.
 
 ![Escrow deployed in Remix IDE](docs/remix-screenshot.svg)
