@@ -56,3 +56,7 @@ forge test --match-path "assignments/21-*/test/*" -vv
   just an address in the tests — there is no actual backend process here.
   The README flow above describes what that backend must do in production.
 - No testnet deployment is claimed and no secrets are used.
+
+## Test screenshot
+
+![Assignment 21 test results screenshot](docs/test-screenshot.svg)

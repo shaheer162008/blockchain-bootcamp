@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="536" viewBox="0 0 1300 536" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21">
+<rect width="1300" height="536" rx="12" fill="#121218"/>
+<rect width="1300" height="44" rx="12" fill="#262634"/>
+<circle cx="27" cy="22" r="9" fill="#ff5f56"/>
+<circle cx="57" cy="22" r="9" fill="#ffbd2e"/>
+<circle cx="87" cy="22" r="9" fill="#27c93f"/>
+<text x="120" y="29" fill="#dcdce6">assignment-10 - terminal</text>
+<text x="28" y="82" fill="#e1e1eb" xml:space="preserve">Assignment 10 - Multisig Wallet - Foundry tests</text>
+<text x="28" y="114" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="146" fill="#8cffa9" xml:space="preserve">$ forge test --match-path &quot;assignments/10-*/test/*&quot; -vv</text>
+<text x="28" y="178" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="210" fill="#78ff8c" xml:space="preserve">[PASS] testConstructorValidation()</text>
+<text x="28" y="242" fill="#78ff8c" xml:space="preserve">[PASS] testExecutesArbitraryCalldata()</text>
+<text x="28" y="274" fill="#78ff8c" xml:space="preserve">[PASS] testNonOwnerCannotSubmitOrApprove()</text>
+<text x="28" y="306" fill="#78ff8c" xml:space="preserve">[PASS] testOneApprovalCannotExecute()</text>
+<text x="28" y="338" fill="#78ff8c" xml:space="preserve">[PASS] testReExecuteReverts()</text>
+<text x="28" y="370" fill="#78ff8c" xml:space="preserve">[PASS] testSameOwnerApprovingTwiceReverts()</text>
+<text x="28" y="402" fill="#78ff8c" xml:space="preserve">[PASS] testTwoDistinctApprovalsExecutePayment()</text>
+<text x="28" y="434" fill="#78ff8c" xml:space="preserve">[PASS] testWalletFundedAndReceivesEth()</text>
+<text x="28" y="466" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="498" fill="#78ff8c" xml:space="preserve">Suite result: ok. 8 passed; 0 failed; 0 skipped</text>
+</svg>

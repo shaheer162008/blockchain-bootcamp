@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="408" viewBox="0 0 1300 408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21">
+<rect width="1300" height="408" rx="12" fill="#121218"/>
+<rect width="1300" height="44" rx="12" fill="#262634"/>
+<circle cx="27" cy="22" r="9" fill="#ff5f56"/>
+<circle cx="57" cy="22" r="9" fill="#ffbd2e"/>
+<circle cx="87" cy="22" r="9" fill="#27c93f"/>
+<text x="120" y="29" fill="#dcdce6">assignment-08 - terminal</text>
+<text x="28" y="82" fill="#e1e1eb" xml:space="preserve">Assignment 08 - Foundry - Foundry tests</text>
+<text x="28" y="114" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="146" fill="#8cffa9" xml:space="preserve">$ forge test --match-path &quot;assignments/08-*/test/*&quot; -vv</text>
+<text x="28" y="178" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="210" fill="#78ff8c" xml:space="preserve">[PASS] test_Increment()</text>
+<text x="28" y="242" fill="#78ff8c" xml:space="preserve">[PASS] test_IncrementAtCapReverts()</text>
+<text x="28" y="274" fill="#78ff8c" xml:space="preserve">[PASS] test_SetValue()</text>
+<text x="28" y="306" fill="#78ff8c" xml:space="preserve">[PASS] test_SetValueAbove100Reverts()</text>
+<text x="28" y="338" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="370" fill="#78ff8c" xml:space="preserve">Suite result: ok. 4 passed; 0 failed; 0 skipped</text>
+</svg>

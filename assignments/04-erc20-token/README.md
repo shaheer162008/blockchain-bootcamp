@@ -54,3 +54,7 @@ forge test --match-path "assignments/04-*/test/*" -vv
 - The owner can mint unlimited new tokens. That is convenient for tests and
   a centralisation risk in production — check the mint policy before holding
   any real token.
+
+## Test screenshot
+
+![Assignment 04 test results screenshot](docs/test-screenshot.svg)

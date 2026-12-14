@@ -63,3 +63,7 @@ forge test --match-path "assignments/18-*/test/*" -vv
 - Single collateral type and a simplified liquidation (no partial-liquidation
   cap, no stability fee) to keep the math readable.
 - No testnet deployment is claimed and no secrets are used anywhere.
+
+## Test screenshot
+
+![Assignment 18 test results screenshot](docs/test-screenshot.svg)

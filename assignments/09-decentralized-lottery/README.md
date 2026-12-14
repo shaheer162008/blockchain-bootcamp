@@ -51,3 +51,7 @@ this contract registered as a consumer, and a Chainlink Automation upkeep
 registered (and funded) to call `checkUpkeep`/`performUpkeep`. Entry fees
 would use the real USDC contract address for that network instead of the
 mock token. No secrets or private keys are stored in this repo.
+
+## Test screenshot
+
+![Assignment 09 test results screenshot](docs/test-screenshot.svg)

@@ -58,3 +58,7 @@ forge test --match-path "assignments/02-*/test/*" -vv
 - This contract is a learning exercise, not a pattern for real storage —
   public write access to shared state is exactly what access control
   (Assignments 3–5) exists to prevent.
+
+## Test screenshot
+
+![Assignment 02 test results screenshot](docs/test-screenshot.svg)

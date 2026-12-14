@@ -48,3 +48,7 @@ forge test --match-path "assignments/17-*/test/*" -vv
 - Sending plain ETH to the contract wraps it via `receive()`.
 - `approve` + `transferFrom` work, the allowance is spent, and spending
   beyond it reverts.
+
+## Test screenshot
+
+![Assignment 17 test results screenshot](docs/test-screenshot.svg)

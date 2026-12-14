@@ -51,3 +51,7 @@ forge test --match-path "assignments/15-*/test/*" -vv
   raw slot 0 of each contract with `vm.load`.
 - Repeated delegatecalls from different users keep writing caller storage and
   tracking the latest original sender, while logic storage stays untouched.
+
+## Test screenshot
+
+![Assignment 15 test results screenshot](docs/test-screenshot.svg)

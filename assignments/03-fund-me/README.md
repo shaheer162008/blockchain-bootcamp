@@ -57,3 +57,7 @@ forge test --match-path "assignments/03-*/test/*" -vv
 - Funders have no refund path — only the owner can move funds out. That is
   the assignment spec, and worth noticing before trusting any similar
   contract with real money.
+
+## Test screenshot
+
+![Assignment 03 test results screenshot](docs/test-screenshot.svg)

@@ -54,3 +54,7 @@ forge test --match-path "assignments/05-*/test/*" -vv
 - Minting is permissioned (owner or one minter). There is no supply cap and
   no public mint price — the marketplace in Assignment 6 adds the payment
   layer on top.
+
+## Test screenshot
+
+![Assignment 05 test results screenshot](docs/test-screenshot.svg)

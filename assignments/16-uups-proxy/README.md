@@ -72,3 +72,7 @@ forge test --match-path "assignments/16-*/test/*" -vv
 - A non-owner upgrade attempt reverts and the proxy stays on V1.
 - `initialize` cannot run twice on the proxy, nor at all on the bare
   implementation, and `proxiableUUID()` returns the EIP-1967 slot.
+
+## Test screenshot
+
+![Assignment 16 test results screenshot](docs/test-screenshot.svg)

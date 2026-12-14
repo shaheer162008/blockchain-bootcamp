@@ -60,3 +60,7 @@ forge test --match-path "assignments/07-*/test/*" -vv
   than a single deployment (see the gas figures in `-vv` output). That is
   the trade-off for one-click setup; clones/proxies would be cheaper but
   add complexity beyond this assignment.
+
+## Test screenshot
+
+![Assignment 07 test results screenshot](docs/test-screenshot.svg)

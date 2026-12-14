@@ -120,3 +120,7 @@ ever touched a repo, screenshot or chat as compromised.
   omitted here on purpose so a clean clone builds with Foundry alone.
 - `forge script` without `--broadcast` is a dry run — a good habit before
   any real deployment.
+
+## Test screenshot
+
+![Assignment 08 test results screenshot](docs/test-screenshot.svg)

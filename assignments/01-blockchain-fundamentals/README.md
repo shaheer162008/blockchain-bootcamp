@@ -165,3 +165,7 @@ forge test --match-path "assignments/01-*/test/*" -vv
   "nonce" is just the block height. Anyone can append a block.
 - In real chains the data itself (transactions) lives in the block; here only
   a hash of the data is stored, which is enough to demonstrate commitment.
+
+## Test screenshot
+
+![Assignment 01 test results screenshot](docs/test-screenshot.svg)

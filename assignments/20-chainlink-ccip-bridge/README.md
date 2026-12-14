@@ -55,3 +55,7 @@ forge test --match-path "assignments/20-*/test/*" -vv
   (burn → message → deliver → mint, replay protection), not real cross-chain
   behaviour: no DON, no fees, no finality, no real router/token-pool
   addresses. No testnet deployment is claimed and no secrets are used.
+
+## Test screenshot
+
+![Assignment 20 test results screenshot](docs/test-screenshot.svg)

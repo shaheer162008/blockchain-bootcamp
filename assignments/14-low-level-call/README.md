@@ -57,3 +57,7 @@ forge test --match-path "assignments/14-*/test/*" -vv
   return data **without reverting the caller**, and the target's storage is
   untouched.
 - The generic `callFunction` works for an arbitrary payload.
+
+## Test screenshot
+
+![Assignment 14 test results screenshot](docs/test-screenshot.svg)

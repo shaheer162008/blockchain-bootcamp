@@ -44,3 +44,7 @@ real funds in any multisig: verify every owner address on the target network,
 test with a small amount first, and make sure owners' keys are backed up —
 losing 2 of 3 keys locks the funds forever. No secrets or private keys are
 stored in this repo.
+
+## Test screenshot
+
+![Assignment 10 test results screenshot](docs/test-screenshot.svg)

@@ -55,3 +55,7 @@ forge test --match-path "assignments/19-*/test/*" -vv
   so the borrower always receives the full amount they asked for.
 - A production UUPS setup would also consider storage gaps, timelocks /
   multisig ownership of upgrades, and a reinitializer if V2 needed new state.
+
+## Test screenshot
+
+![Assignment 19 test results screenshot](docs/test-screenshot.svg)

@@ -46,3 +46,7 @@ be sponsored; the holder needs no ETH at all. Authorizations are bearer
 instruments until executed — anyone holding the signature can submit it, so
 short validity windows matter. No secrets or private keys are stored in this
 repo; test keys exist only inside the tests.
+
+## Test screenshot
+
+![Assignment 13 test results screenshot](docs/test-screenshot.svg)

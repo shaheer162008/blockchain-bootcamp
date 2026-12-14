@@ -41,3 +41,7 @@ name or verifying contract they don't recognise. Production contracts usually
 cache the domain separator and recompute it only if the chain id changes
 (fork protection); computing it dynamically, as here, is simpler and always
 correct. No secrets or private keys are stored in this repo.
+
+## Test screenshot
+
+![Assignment 12 test results screenshot](docs/test-screenshot.svg)

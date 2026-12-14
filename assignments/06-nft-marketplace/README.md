@@ -57,3 +57,7 @@ buyer funded with 20 tokens.
 - Payment is taken before minting; because the transaction is atomic, a
   failed mint would revert the payment too, so the buyer cannot pay and
   receive nothing.
+
+## Test screenshot
+
+![Assignment 06 test results screenshot](docs/test-screenshot.svg)

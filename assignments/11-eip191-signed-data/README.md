@@ -41,3 +41,7 @@ signature collected for one app can be replayed in another that accepts the
 same text. That is exactly the weakness EIP-712 (Assignment 12) fixes with
 typed data and a domain separator. Never ask users to sign opaque hashes, and
 never store real private keys in code or in this repo — none are.
+
+## Test screenshot
+
+![Assignment 11 test results screenshot](docs/test-screenshot.svg)
