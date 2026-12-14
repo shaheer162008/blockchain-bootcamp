@@ -24,8 +24,10 @@ Run a single assignment's checks, e.g. the NFT marketplace:
 forge test --match-path "assignments/06-*/test/*" -vv
 ```
 
-GitHub Actions runs `forge build` + `forge test` on every push to `main`
-(see `.github/workflows/test.yml`), so the checks are verified in CI too.
+To also verify the checks in CI, add `.github/workflows/test.yml` with a
+workflow that installs Foundry and runs `forge build` + `forge test -vv` on
+pushes to `main`. (The automation that pushed this repo did not have GitHub's
+workflows permission, so that one file has to be added by the repo owner.)
 
 ## Assignments
 
