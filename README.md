@@ -1,6 +1,7 @@
 # Blockchain Bootcamp
 
-All 21 assignments from the Blockchain & Smart Contract Development list, in
+All 21 assignments from the Blockchain & Smart Contract Development list, plus
+the Escrow upgradeable-proxy assignment (22), in
 **one repository, one folder per assignment, everything on `main`** — each with
 its contract(s), Foundry tests that prove the required behaviour, and a README
 explaining the concept and how to run its checks.
@@ -8,8 +9,9 @@ explaining the concept and how to run its checks.
 ## Quick start
 
 You only need [Foundry](https://book.getfoundry.sh/getting-started/installation).
-There are **no external Solidity dependencies** (no OpenZeppelin, no forge-std,
-no git submodules), so a clean clone builds as-is:
+There are **no git submodules or install steps**: assignments 1–21 are
+dependency-free, and assignment 22's OpenZeppelin v5.1.0 is vendored under
+`lib/openzeppelin`, so a clean clone builds as-is:
 
 ```bash
 git clone https://github.com/shaheer162008/blockchain-bootcamp.git
@@ -54,6 +56,7 @@ workflows permission, so that one file has to be added by the repo owner.)
 | 19 | [19-stablecoin-fee-uups](assignments/19-stablecoin-fee-uups) | Flat $1 mint fee to treasury, introduced via UUPS V1 → V2 upgrade with position preserved |
 | 20 | [20-chainlink-ccip-bridge](assignments/20-chainlink-ccip-bridge) | CCIP-style cross-chain token transfer traced by message ID (local router mock) |
 | 21 | [21-custom-bridge](assignments/21-custom-bridge) | Burn on source, authorised backend relay, mint on destination, replay-safe transfer IDs |
+| 22 | [22-escrow-upgradeable-proxy](assignments/22-escrow-upgradeable-proxy) | Escrow (buyer/seller/arbitrator, dispute, refund) behind an OpenZeppelin UUPS proxy, V1 → V2 upgrade with platform fee |
 
 ## Layout
 
