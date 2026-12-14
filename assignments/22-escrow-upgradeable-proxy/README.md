@@ -105,6 +105,8 @@ and using a funded testnet-only wallet. Never commit a private key.
 
 ## Deployment proof
 
+![Escrow deployment and transactions screenshot](docs/deployment-screenshot.svg)
+
 [`docs/deployment-proof.md`](docs/deployment-proof.md) is the full transcript
 of a real local deployment run: V1 implementation + proxy deployed, escrow
 created/funded/accepted with 2 ETH locked, proxy upgraded to V2 at the same

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="952" viewBox="0 0 1500 952" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21">
+<rect width="1500" height="952" rx="12" fill="#121218"/>
+<rect width="1500" height="44" rx="12" fill="#262634"/>
+<circle cx="27" cy="22" r="9" fill="#ff5f56"/>
+<circle cx="57" cy="22" r="9" fill="#ffbd2e"/>
+<circle cx="87" cy="22" r="9" fill="#27c93f"/>
+<text x="120" y="29" fill="#dcdce6">escrow-deployment - terminal</text>
+<text x="28" y="82" fill="#e1e1eb" xml:space="preserve">Escrow UUPS Proxy - Deployment &amp; Transactions (Anvil, chain 31337)</text>
+<text x="28" y="114" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="146" fill="#8cffa9" xml:space="preserve">$ forge script DeployEscrow.s.sol --broadcast</text>
+<text x="28" y="178" fill="#e1e1eb" xml:space="preserve">  EscrowV1 implementation: 0x5FbDB2315678afecb367f032d93F642f64180aa3</text>
+<text x="28" y="210" fill="#e1e1eb" xml:space="preserve">  ERC1967 proxy:           0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512</text>
+<text x="28" y="242" fill="#78ff8c" xml:space="preserve">  ONCHAIN EXECUTION COMPLETE &amp; SUCCESSFUL.</text>
+<text x="28" y="274" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="306" fill="#8cffa9" xml:space="preserve">$ cast call &lt;proxy&gt; &#x27;version()(uint256)&#x27;        -&gt; 1</text>
+<text x="28" y="338" fill="#8cffa9" xml:space="preserve">$ cast send &lt;proxy&gt; createEscrow(seller, arbitrator, 2 ETH)   # buyer</text>
+<text x="28" y="370" fill="#8cffa9" xml:space="preserve">$ cast send &lt;proxy&gt; depositFunds(1) --value 2ether            # buyer</text>
+<text x="28" y="402" fill="#8cffa9" xml:space="preserve">$ cast send &lt;proxy&gt; acceptEscrow(1)                           # seller</text>
+<text x="28" y="434" fill="#8cffa9" xml:space="preserve">$ cast balance &lt;proxy&gt;                          -&gt; 2000000000000000000 (2 ETH locked)</text>
+<text x="28" y="466" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="498" fill="#8cffa9" xml:space="preserve">$ forge script UpgradeEscrow.s.sol --broadcast  # V1 -&gt; V2, 2.5% fee</text>
+<text x="28" y="530" fill="#e1e1eb" xml:space="preserve">  EscrowV2 implementation: 0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0</text>
+<text x="28" y="562" fill="#78ff8c" xml:space="preserve">  ONCHAIN EXECUTION COMPLETE &amp; SUCCESSFUL.</text>
+<text x="28" y="594" fill="#8cffa9" xml:space="preserve">$ cast call &lt;proxy&gt; &#x27;version()(uint256)&#x27;        -&gt; 2  (same proxy address)</text>
+<text x="28" y="626" fill="#8cffa9" xml:space="preserve">$ cast call &lt;proxy&gt; &#x27;escrowCount()(uint256)&#x27;    -&gt; 1  (escrow preserved)</text>
+<text x="28" y="658" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="690" fill="#8cffa9" xml:space="preserve">$ cast send &lt;proxy&gt; releaseFunds(1)             # buyer</text>
+<text x="28" y="722" fill="#e1e1eb" xml:space="preserve">  status 1 (success)</text>
+<text x="28" y="754" fill="#8cffa9" xml:space="preserve">$ cast balance &lt;seller&gt;    -&gt; 10001.9499... ETH (1.95 ETH received)</text>
+<text x="28" y="786" fill="#8cffa9" xml:space="preserve">$ cast balance &lt;treasury&gt;  -&gt; 10000.05 ETH      (0.05 ETH fee)</text>
+<text x="28" y="818" fill="#8cffa9" xml:space="preserve">$ cast balance &lt;proxy&gt;     -&gt; 0</text>
+<text x="28" y="850" fill="#e1e1eb" xml:space="preserve"></text>
+<text x="28" y="882" fill="#8cffa9" xml:space="preserve">$ forge test --match-path &#x27;assignments/22-*/test/*&#x27;</text>
+<text x="28" y="914" fill="#78ff8c" xml:space="preserve">  11 passed; 0 failed; 0 skipped</text>
+</svg>
