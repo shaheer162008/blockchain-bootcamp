@@ -52,3 +52,9 @@ forge test --match-path "assignments/17-*/test/*" -vv
 ## Test screenshot
 
 ![Assignment 17 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/17-weth/Assignment17Remix.sol`](../../remix/17-weth/Assignment17Remix.sol): deploy `Assignment17Demo`, call `run()`, then read `result()`.
+
+![Assignment 17 Remix screenshot](docs/remix-screenshot.svg)

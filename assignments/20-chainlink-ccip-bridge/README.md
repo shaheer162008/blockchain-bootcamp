@@ -59,3 +59,9 @@ forge test --match-path "assignments/20-*/test/*" -vv
 ## Test screenshot
 
 ![Assignment 20 test results screenshot](docs/test-screenshot.svg)
+
+## Remix IDE screenshot
+
+Compiled and run in Remix IDE (Solidity 0.8.26, Remix VM) using the flattened single-file version at [`remix/20-chainlink-ccip-bridge/Assignment20Remix.sol`](../../remix/20-chainlink-ccip-bridge/Assignment20Remix.sol): deploy `Assignment20Demo`, call `run()`, then read `result()`.
+
+![Assignment 20 Remix screenshot](docs/remix-screenshot.svg)
